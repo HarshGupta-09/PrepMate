@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-
+// used to store conversation (questions and ans) of user and ai
 const interviewTurnSchema = new mongoose.Schema(
   {
     interviewId: {

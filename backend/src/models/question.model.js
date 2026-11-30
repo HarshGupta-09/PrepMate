@@ -1,5 +1,7 @@
 import mongoose from "mongoose";
 
+
+// session k jo questions create honge vo store krega with answers
 const questionSchema = new mongoose.Schema(
     {
         sessionId: {

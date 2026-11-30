@@ -1,5 +1,4 @@
 import jwt from "jsonwebtoken";
-
 import asyncHandler from "../utils/asyncHandler.js";
 import ApiError from "../utils/ApiError.js";
 import { AUTH_MESSAGES } from "../constants/index.js";
