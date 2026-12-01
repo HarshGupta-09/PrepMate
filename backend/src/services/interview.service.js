@@ -271,7 +271,7 @@ const submitAnswerService = async (userId, interviewId, answer) => {
 
     // Generate next AI question
     const nextQuestion = await generateNextQuestionService(
-        userId,
+        userId, 
         interviewId
     );
 
